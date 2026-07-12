@@ -38,6 +38,24 @@ export default function Home() {
 
       <section className="process-band"><div className="wrap process-grid"><div><span>01</span><b>Detectamos el cuello de botella</b></div><div><span>02</span><b>Configuramos la solución</b></div><div><span>03</span><b>Probamos con casos reales</b></div><div><span>04</span><b>Medimos y mejoramos</b></div></div></section>
 
+      <section className="section wrap demo-section" id="demo">
+        <div className="section-heading"><div><div className="eyebrow">DEMO / EN MOVIMIENTO</div><h2>Mirá cómo trabaja Wabrix.</h2></div><p>Dos secuencias breves reproducen el circuito real: una consulta llega, el sistema la entiende y el negocio recibe una oportunidad lista para avanzar.</p></div>
+        <div className="motion-grid">
+          <article className="motion-frame" aria-label="Demostración animada de atención por WhatsApp">
+            <div className="motion-title"><span><i className="recording" /> DEMO 01 · WHATSAPP</span><b>00:08</b></div>
+            <div className="phone-demo"><div className="phone-head"><img src="/wabrix-mark.png" alt="" /><div><b>Asistente Wabrix</b><small>activo ahora</small></div><span>•••</span></div><div className="demo-chat"><div className="demo-bubble demo-in">Hola, ¿tenés turno mañana?</div><div className="thinking"><i/><i/><i/></div><div className="demo-bubble demo-out">Sí, quedan dos horarios disponibles.</div><div className="slot-row"><span>10:30</span><span>16:00</span></div><div className="confirmed">✓ Turno reservado · 16:00</div></div></div>
+            <div className="video-timeline"><span /><i /></div>
+          </article>
+          <article className="motion-frame analytics-frame" aria-label="Demostración animada del panel comercial">
+            <div className="motion-title"><span><i className="recording cyan-rec" /> DEMO 02 · PANEL</span><b>EN VIVO</b></div>
+            <div className="analytics-head"><div><small>CONVERSIÓN SEMANAL</small><strong>+28%</strong></div><span>Últimos 7 días⌄</span></div>
+            <div className="chart-stage"><div className="chart-grid-lines"/><div className="bars"><i style={{"--h":"32%"} as React.CSSProperties}/><i style={{"--h":"48%"} as React.CSSProperties}/><i style={{"--h":"43%"} as React.CSSProperties}/><i style={{"--h":"65%"} as React.CSSProperties}/><i style={{"--h":"58%"} as React.CSSProperties}/><i style={{"--h":"82%"} as React.CSSProperties}/><i style={{"--h":"94%"} as React.CSSProperties}/></div><div className="chart-labels"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span></div></div>
+            <div className="live-events"><div><span className="event-icon">✓</span><p><b>Nuevo turno confirmado</b><small>Kinesiología · hoy 16:00</small></p><time>AHORA</time></div><div><span className="event-icon lead">↗</span><p><b>Consulta derivada a Javier</b><small>Presupuesto · prioridad alta</small></p><time>14:38</time></div></div>
+          </article>
+        </div>
+        <div className="proof-grid"><div><strong>8s</strong><span>respuesta inicial</span></div><div><strong>24/7</strong><span>atención disponible</span></div><div><strong>1 panel</strong><span>para ver oportunidades</span></div><div><strong>100%</strong><span>derivación humana</span></div></div>
+      </section>
+
       <section className="section wrap" id="planes"><div className="section-heading"><div><div className="eyebrow">SISTEMA / 02</div><h2>Una entrada para cada etapa.</h2></div><p>Empezá por lo que hoy más impacto puede generar. La propuesta final se ajusta al alcance real de tu negocio.</p></div>
         <div className="pricing-grid">{packages.map((p) => <article className={`price-card ${p.featured ? "featured" : ""}`} key={p.name}>{p.featured && <div className="featured-label">MAYOR IMPACTO</div>}<div className="card-code">IMPLEMENTACIÓN</div><h3>{p.name}</h3><div className="price">{p.price}</div><div className="fee">+ {p.fee}</div><ul>{p.items.map(i => <li key={i}><span>✓</span>{i}</li>)}</ul><WhatsAppLink label="Consultar este plan" plan={p.name} ghost={!p.featured} /></article>)}</div>
       </section>
